@@ -69,7 +69,7 @@ const App: React.FC = () => {
       setState(prev => ({ 
         ...prev, 
         isLoading: false, 
-        error: "Failed to generate your set. Please check your connection and try again." 
+        error: err?.message || "Failed to generate your set. Please check your connection and try again." 
       }));
     }
   };

@@ -1,5 +1,6 @@
 {
   "name": "Maternity Magic Studio",
   "description": "Transform your photos into elegant, professional maternity photoshoot images using Gemini AI.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
